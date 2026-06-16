@@ -43,11 +43,7 @@ formulario.addEventListener("submit", function (event) {
   }
   error.textContent = "";
 
-  const url =
-    `resultado.html?nombre=${encodeURIComponent(nombre)}` +
-    `&email=${encodeURIComponent(email)}` +
-    `&edad=${edad}` +
-    `&pais=${encodeURIComponent(pais)}`;
+  const url = `../Desarrollador B/registro.html?nombre=${encodeURIComponent(nombre)}&email=${encodeURIComponent(email)}&edad=${edad}&pais=${encodeURIComponent(pais)}`;
 
   window.location.href = url;
 });
